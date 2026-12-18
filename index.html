@@ -480,6 +480,12 @@
     .hero-stats { gap: 1.5rem; }
     section { padding: 4rem 1.5rem; }
   }
+  .full-credits { max-width: 900px; margin: 0 auto; padding: 5rem 2rem; font-size: 1.1rem; line-height: 1.6; }
+  .full-credits h2 { font-size: 2rem; margin-bottom: 1rem; }
+  .full-credits h3 { font-size: 1.4rem; margin: 2rem 0 .5rem; color: var(--gold); }
+  .full-credits h4 { font-family: 'DM Mono', monospace; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 1.5rem 0 .5rem; }
+  .full-credits ul { list-style: none; columns: 2 280px; column-gap: 2rem; }
+  .full-credits li { margin-bottom: .3rem; break-inside: avoid; }
 </style>
 
 <script type="application/ld+json">
@@ -805,7 +811,7 @@
   <a id="contact-email-link" class="contact-email reveal" href="#"></a>
   <script>
     (function(){
-      var u='ainslie',d='mac.com',e=u+'@'+d;
+      var u='ainslie',d='ainsliegrosser.com',e=u+'@'+d;
       var l=document.getElementById('contact-email-link');
       l.href='mailto:'+e; l.textContent=e;
     })();
@@ -821,7 +827,7 @@
 
 
 <!-- SEO Credits Section - visible to search engines -->
-<section style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;" aria-hidden="true">
+<section id="full-credits" class="full-credits">
   <h2>Ainslie Grosser — Full Mixing Credits</h2>
   <p>Ainslie Grosser is a Grammy Award-winning mixing engineer based in Nashville, Tennessee, originally from Perth, Australia. With over two decades of professional mixing experience, Ainslie has worked across Contemporary Christian Music (CCM), Christian music, worship, country, mainstream pop, and film soundtrack genres. Early career highlights include co-founding Elevate Music label in Australia with David Smallbone (father of for KING and COUNTRY members Joel and Luke Smallbone and Rebecca St. James), producing and mixing one of the first CCM records to reach number one on Christian Hit Radio charts mixed entirely in the box. Grammy Award winner for for KING and COUNTRY Run Wild Live Free Love Strong 2014. Notable projects include Matt Redman 10000 Reasons, Crowder Milk and Honey, Casting Crowns Only Jesus, We The Kingdom Live at Ocean Way Nashville, for KING and COUNTRY Burn the Ships, film soundtracks Priceless and A Drummer Boy Christmas. Specialising in live worship recording, live concert albums, studio albums, and audio for video. Currently developing DAW plug-ins for live album mixing workflows.</p>
   <h3>Selected Mixing Credits — Artists and Albums Mixed by Ainslie Grosser</h3>
@@ -1023,7 +1029,7 @@
 </footer>
 
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
   // Nav scroll
   const nav = document.getElementById('nav');
   window.addEventListener('scroll', () => {
